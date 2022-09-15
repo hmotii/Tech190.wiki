@@ -1,2 +1,4 @@
 Journal Entry:
-My idea is in a isometric game style with turn based elements. A Story based game for the main game but to include player vs player arena. Focused on IOS platform. Using crypto currency for in game purchases and wagers in PvP arena mode. Players can place wagers in arena mode and competitors can accept crypto wager money, and unique loot purchasable in game. 
+
+For this class Im not sure what I'm doing but long term ideas that I have inspiration for is to build a strategy turn based game. A Story based game for the main game but to include player vs player arena for competitive play. Focused on IOS platform for mobile gaming on current iPhone and iPad devices.
+I'd like to incorporate crypto currency for in game purchases and wagers in PvP arena mode. Players can place wagers in arena mode and competitors can accept crypto wager money, and unique loot purchasable in game. In Arena one player is defending while other is attacking. Level will be pre-generated and players will have to strategically place characters for best approach.
