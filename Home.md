@@ -5,3 +5,6 @@ crypto currency and video gaming I feel is on a collision course and will change
 Journal Entry Week 3,
 
 I've learned that people are buying and selling property in the digital world of the metaverse. My gut tells me that the traditional brick and mortar stores are being sucked into a virtual area where online shopping can evolve into virtual online shopping. If Best Buy or a retail store, like amazon, that sells something such as furniture, created a virtual store you could walk through and see, in proper scale, the product you want to buy, online shopping would be more of an immersive experiance and replace the expense brick and mortar store front with a single digital land.
+
+Journal Entry Week 4,
+Nvidia is trying to corner the metverse market by creating what's called the omniverse. My understanding is that this simply is just a version of the metaverse that is optimized for graphical interface that is optimized to run on their RTX graphic cards. They would gain to benefit graphic card sales if the omniverse gains mass adoption.
