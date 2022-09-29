@@ -9,3 +9,7 @@ I've learned that people are buying and selling property in the digital world of
 Journal Entry Week 4,
 
 Nvidia is trying to corner the metverse market by creating what's called the omniverse. My understanding is that this simply is just a version of the metaverse that is optimized for graphical interface that is optimized to run on their RTX graphic cards. They would gain to benefit graphic card sales if the omniverse gains mass adoption.
+
+Journal Entry week 5,
+
+I have learned that I will need to pace myself in learning game design and start with small ideas to gain experience before trying to accomplish long term Ideas. Once I have a handle and expertise in using platforms like unity, and more preferably Unreal Engine 5, which seems to be the next big thing in game design, Then I can move to bigger ideas. For now I will switch to a basic 2d platform game to get through the class and gain experience.
