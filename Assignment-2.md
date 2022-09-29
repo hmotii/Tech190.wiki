@@ -1,1 +1,2 @@
-Journal
+Story Narrative:
+So my basic 2d platform game is going to be a WallstreetBets Ape running around trying to collect crypto coins while facing dangerous Hedge Funds and Banks trying to steal your assets. The Main villain is Ken Griffin who is the head of Citadel, a major market maker. 
